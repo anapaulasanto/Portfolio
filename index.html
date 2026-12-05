@@ -2,217 +2,163 @@
 <html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Ana Paula - Portfólio</title>
-    <link rel="shortcut icon" href="src/images/favicon.png" type="image/x-icon">
-    <!-- Vars CSS -->
-    <link rel="stylesheet" href="src/css/vars.css">
-    <!-- CDN Animate -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/3.7.2/animate.min.css"/>
-    <!-- CSS -->
-    <link rel="stylesheet" href="src/css/estilos.css">
-    <link rel="stylesheet" href="src/css/media.css">
-    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Portfólio de Ana Paula Araújo, desenvolvedora full stack .NET na Tactium. Experiência com C#, ASP.NET, SQL Server e projetos em React.">
+    <title>Ana Paula Araújo | Desenvolvedora Full Stack .NET</title>
+    <link rel="canonical" href="https://anapaulasanto.github.io/Portfolio/">
+    <link rel="icon" href="src/images/favicon.png" type="image/png">
+    <link rel="stylesheet" href="src/css/vars.css?v=2">
+    <link rel="stylesheet" href="src/css/estilos.css?v=2">
+    <link rel="stylesheet" href="src/css/media.css?v=2">
 </head>
 <body>
-    
-    <header class="header">
-        <img class="bg-header" src="./src/images/about-bg2.jpg" alt="imagem de fundo">
-        <nav>
-           <!-- <div class="container">
-                 <div class="btn-mode"></div>
-            </div> -->
-        </nav>
-        
-        <div class="about-header" id="header">
-            <img src="./src/images/about-img.jpeg" alt="foto">
+    <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
 
-            <div class="about-text">
-                <h1>
-                    <span class="about-title">OLÁ! EU SOU A ANA PAULA,</span> <br>
-                    BEM VINDO(A) AO MEU PORTFÓLIO.
-                </h1>
-                <button class="glow-on-hover"><a href="#about-me">SOBRE MIM</a></button>
-            </div>
-
-            <div class="navbar">               
-                <a href="#header">
-                    <div class="box">
-                        <div class="icon">
-                            <i class="fa-solid fa-house-user"></i>
-                        </div>
-                        <p>Home</p>
-                </a>                  
-                </div>
-        
-                <a href="#about-me">
-                    <div class="box">
-                        <div class="icon">
-                            <i class="fa-solid fa-user"></i>
-                        </div>
-                        <p>Sobre</p>
-                    </div>
-                </a>
-                            
-                <a href="#projects">
-                    <div class="box">
-                        <div class="icon">
-                            <i class="fa-solid fa-briefcase"></i>
-                        </div>
-                        <p>Projetos</p>
-                    </div>
-                </a>
-
-                <a href="#contato">
-                    <div class="box">
-                        <div class="icon">
-                            <i class="fa-solid fa-envelope"></i>
-                        </div>
-                        <p>Contato</p>
-                    </div>
-                </a>              
-            </div>
-
+    <header class="site-header">
+        <div class="container header-inner">
+            <a class="brand" href="#header">Ana Paula Araújo</a>
+            <nav aria-label="Navegação principal">
+                <ul class="site-nav">
+                    <li><a href="#about-me">Sobre</a></li>
+                    <li><a href="#projects">Projetos</a></li>
+                    <li><a href="#contato">Contato</a></li>
+                </ul>
+            </nav>
         </div>
     </header>
-    <main class="main">
-        <section class="about-me" id="about-me">
 
-            <div class="text-about-me">
-                <h2 class="title-about-me">
-                    SOBRE MIM
-                </h2>
-                <h3 class="down-title">RESUMO</h3>
-                <p class="subtitle-about-me">
-                   Estudante de Análise e desenvolvimento de sistemas, apaixonada por tecnologia e por novos desafios. Desde pequena nutro uma paixão pela área digital, hoje, tenho o prazer de me aprofundar nessa área e obter ainda mais conhecimento, embarcando em uma jornada de estudos dedicados ao Front-end e ao Back-end. <br><br>
-                   Meu foco é estar sempre atualizada, para isso, combino o que aprendo na graduação com os conhecimentos obtidos por meio de cursos, os quais aplico em meus projetos, aprimorando ainda mais minhas habilidades. <br><br>
-                   Para além do código, sou uma entusiasta de jogos, e nos momentos de lazer, procuro fazer atividades das quais gosto, como sair com amigos, conhecer novos lugares e desfrutar de filmes e séries.
-                </p>
-            </div>
-
-            <button id="btn-cv"><a href="https://github.com/anapaulasanto/Portfolio/blob/main/src/images/cv-ana-paula.jpg" target="_blank">Baixar CV</a></button>
-
-        </section>
-
-         <section id="projects" class="projects"> 
-
-            <div class="text-projects">
-                <h1 class="title-projects">PROJETOS</h1>
-                <h3 class="down-title-projects">PORTFÓLIO</h3>
-                <p class="subtitle-projects">Confira alguns dos meus projetos em destaque</p>
-            </div>
-
-            <div class="cards-projects">
-                <div class="card1 card" >
-                    <div class="img-box">
-                        <img class="img-card" id="img-card1" src="src/images/img-card1.png" alt="Imagem da página do Apple Watch">
-                    </div>
-                    <div class="content">
-                        <h2>Página Apple Watch</h2>
-                        <div class="icons-card">
-                            <img class="icon-card" src="src/images/html-icon.png" alt="Ícone do HTML">
-                            <img class="icon-card" src="src/images/css-icon.png" alt="Ícone do CSS">
-                            <img class="icon-card" src="src/images/js-icon.png" alt="Ícone do JavaScript">
-                        </div>
-                        <p>Página feita com HTML, CSS e interações JavaScript.</p>
-                        <button  class="read-more"><a target="_blank" href="https://anapaulasanto.github.io/Projeto-Apple-Watch/">Ver no GitHub Pages</a></button>
+    <main id="conteudo" tabindex="-1">
+        <section class="hero" id="header" aria-labelledby="titulo">
+            <div class="container hero-grid">
+                <div class="hero-copy">
+                    <p class="eyebrow">Fortaleza, CE</p>
+                    <h1 id="titulo">Desenvolvedora<br> Full Stack <span>.NET</span></h1>
+                    <p class="hero-description">Desenvolvo e modernizo aplicações web de CRM e monitoramento na Tactium com C#, ASP.NET, SQL Server e JavaScript. Também crio interfaces em React em projetos próprios e acadêmicos.</p>
+                    <div class="actions">
+                        <a class="button button-primary" href="#projects">Ver projetos</a>
+                        <a class="button button-secondary" href="https://br.linkedin.com/in/ana-paula-ara%C3%BAjo-22bb69267">Ver LinkedIn</a>
                     </div>
                 </div>
-
-                <div class="card2 card" >
-                    <div class="img-box">
-                        <img class="img-card" id="img-card2" src="src/images/img-card2.png" alt="Imagem da página do audiobook">
-                    </div>
-                    <div class="content">
-                        <h2>Audiobook</h2>
-                        <div class="icons-card">
-                            <img class="icon-card" src="src/images/html-icon.png" alt="Ícone do HTML">
-                            <img class="icon-card" src="src/images/css-icon.png" alt="Ícone do CSS">
-                            <img class="icon-card" src="src/images/js-icon.png" alt="Ícone do JavaScript">
-                            <img class="icon-card" src="src/images/bs-icon.png" alt="Ícone do Bootstrap">
-                        </div>
-                        <p>Projeto responsivo de um audiobook com manipulação de audio feito com HTML, CSS, JavaScript e Bootstrap</p>
-                        <button  class="read-more"><a target="_blank" href="https://anapaulasanto.github.io/Projeto-Audiobook/">Ver no GitHub Pages</a></button>
-                    </div>
+                <div class="portrait">
+                    <img src="src/images/about-img.jpeg" width="640" height="640" alt="Retrato de Ana Paula Araújo" fetchpriority="high">
                 </div>
-
-                <div class="card3 card" >
-                    <div class="img-box">
-                        <img class="img-card" id="img-card3" src="src/images/img-card3.png" alt="Imagem da página do audiobook">
-                    </div>
-                    <div class="content">
-                        <h2>Sistema de cadastro e listagem de produtos</h2>
-                        <div class="icons-card">
-                            <img class="icon-card" src="src/images/html-icon.png" alt="Ícone do HTML">
-                            <img class="icon-card" src="src/images/css-icon.png" alt="Ícone do CSS">
-                            <img class="icon-card" src="src/images/bs-icon.png" alt="Ícone do Bootstrap">
-                            <img class="icon-card" src="src/images/py-icon.png" alt="Ícone do Python">
-                        </div>
-                        <p>Sistema de cadastro e listagem de produtos ligada com banco de dados usando HTML, CSS, Bootstrap e Django</p>
-                        <button  class="read-more"><a target="_blank" href="https://anapaulasanto.github.io/Projeto-study-async/">Ver no GitHub Pages</a></button>
-                    </div>
-                </div>
-
-                <div class="card4 card" >
-                    <div class="img-box">
-                        <img class="img-card" id="img-card4" src="src/images/img-card4.png" alt="Imagem da página da imobiliaria">
-                    </div>
-                    
-                    <div class="content">
-                        <h2>Site imobiliária iMovi</h2>
-                        <div class="icons-card">
-                            <img class="icon-card" src="src/images/html-icon.png" alt="Ícone do HTML">
-                            <img class="icon-card" src="src/images/css-icon.png" alt="Ícone do CSS">
-                            <img class="icon-card" src="src/images/bs-icon.png" alt="Ícone do Bootstrap">
-                        </div>
-                        <p>Página responsiva de uma imobiliária usando o framework Bootstrap</p>
-                        <button  class="read-more"><a target="_blank" href="https://anapaulasanto.github.io/iMovi-project/">Ver no GitHub Pages</a></button>
-                    </div>
-                </div>
-
-                <div class="card5 card" >
-                    <div class="img-box">
-                        <img class="img-card" id="img-card5" src="src/images/img-card5.png" alt="Imagem do site de salão de beleza">
-                    </div>
-                    
-                    <div class="content">
-                        <h2>Site salão de beleza IA Salon</h2>
-                        <div class="icons-card">
-                            <img class="icon-card" src="src/images/html-icon.png" alt="Ícone do HTML">
-                            <img class="icon-card" src="src/images/css-icon.png" alt="Ícone do CSS">
-                            <img class="icon-card" src="src/images/js-icon.png" alt="Ícone do JavaScript">
-                        </div>
-                        <p>Página responsiva de um salão de beleza com interação Js em botões interativos</p>
-                        <button class="read-more"><a target="_blank" href="https://anapaulasanto.github.io/IA-Salon/">Ver no GitHub Pages</a></button>
-                    </div>
-                </div>           
-            </div>
-            <div id="btn-ver-mais">
-                <button id="btn-cv"><a href="https://github.com/anapaulasanto/Front-end-projects" target="_blank">Ver mais</a></button>
-            </div>           
-        </section>
-
-        <section class="contato" id="contato">
-            <div class="text-contato">
-                <h2 class="title-contato">CONTATO</h2>
-                <h3 class="down-contato">ME ENCONTRE</h3>
-                <p class="subtitle-contato">Sinta-se à vontade para entrar em contato comigo</p>
-            </div>
-
-            <div class="btn-contato">
-                <button class="button-contato" id="btn-linkedin"><a href="https://www.linkedin.com/in/ana-paula-araujo-22bb69267/" target="_blank"><i class="fa-brands fa-linkedin-in"></i></a></button>
-                <button class="button-contato" id="btn-github"><a href="https://github.com/anapaulasanto" target="_blank"><i class="fa-brands fa-github"></i></a></button>
-                <button class="button-contato" id="btn-instagram"><a href="https://www.instagram.com/anapsantoo?igsh=YTQwZjQ0NmI0OA==" target="_blank"><i class="fa-brands fa-instagram"></i></a></button>
-                <button class="button-contato" id="btn-email"><a href="mailto:ana.paraujosanto@gmail.com" target="_blank"><i class="fa-solid fa-envelope"></i></a></button>
             </div>
         </section>
 
-        <footer>
-            <p>Desenvolvido por <span>Ana Paula</span>.</p>
-        </footer>
-        
+        <section class="section" id="about-me" aria-labelledby="titulo-sobre">
+            <div class="container about-grid">
+                <div class="section-heading">
+                    <h2 id="titulo-sobre">Sobre mim</h2>
+                    <p>Desenvolvimento web e qualidade de software.</p>
+                </div>
+                <div class="about-content">
+                    <p>Sou desenvolvedora full stack na <strong>Tactium</strong> e curso <strong>Análise e Desenvolvimento de Sistemas</strong> na Unichristus. No WebChat, implementei os fluxos de cadastro, login e histórico de atendimentos. Também refatorei a página principal do OmniMonitor e implementei um filtro para consultar atendimentos retomados no SQL Server.</p>
+                    <p>Comecei em testes de software e introduzi a automação com Playwright na equipe de qualidade. Hoje, uso essa experiência para reproduzir falhas, investigar sua causa e validar as correções que implemento.</p>
+                    <ul class="tags" aria-label="Principais tecnologias">
+                        <li>C#</li>
+                        <li>ASP.NET</li>
+                        <li>SQL Server</li>
+                        <li>JavaScript</li>
+                        <li>React</li>
+                        <li>Tailwind CSS</li>
+                        <li>Playwright</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section class="section projects" id="projects" aria-labelledby="titulo-projetos">
+            <div class="container">
+                <div class="section-heading project-heading">
+                    <h2 id="titulo-projetos">Projetos</h2>
+                    <a class="text-link" href="https://github.com/anapaulasanto?tab=repositories">Ver mais no GitHub</a>
+                </div>
+                <div class="projects-grid">
+                    <article class="project-card">
+                        <img class="project-image" src="src/images/projects/rota-segura.webp" width="960" height="540" loading="lazy" alt="Tela do Rota Segura com mapa e detalhes do trajeto">
+                        <div class="project-content">
+                            <h3>Rota Segura</h3>
+                            <p>Desenvolvi uma aplicação para comparar rotas a pé, de bicicleta e de carro. Integrei o Google Maps para mostrar o trajeto e o Gemini para responder perguntas sobre o percurso selecionado.</p>
+                            <ul class="tags" aria-label="Tecnologias do Rota Segura">
+                                <li>React</li>
+                                <li>Node.js</li>
+                                <li>Express</li>
+                                <li>MySQL</li>
+                            </ul>
+                            <div class="project-links">
+                                <a class="text-link" href="https://github.com/anapaulasanto/rota-segura">Ver código do Rota Segura</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="project-card">
+                        <img class="project-image" src="src/images/projects/bibliotech.webp" width="960" height="540" loading="lazy" alt="Interface do sistema de biblioteca BiblioTech">
+                        <div class="project-content">
+                            <h3>BiblioTech</h3>
+                            <p>Em um projeto em equipe, estruturei o front-end, integrei as telas com a API e desenvolvi funcionalidades para leitores e administradores. O catálogo combina o acervo da biblioteca com resultados da Google Books API.</p>
+                            <ul class="tags" aria-label="Tecnologias do BiblioTech">
+                                <li>React</li>
+                                <li>Tailwind CSS</li>
+                                <li>DaisyUI</li>
+                            </ul>
+                            <div class="project-links">
+                                <a class="text-link" href="https://github.com/anapaulasanto/public-library">Ver código do BiblioTech</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="project-card">
+                        <img class="project-image" src="src/images/projects/vaga-marcada.webp" width="960" height="540" loading="lazy" alt="Interface do protótipo de estacionamento Vaga Marcada">
+                        <div class="project-content">
+                            <h3>Vaga Marcada</h3>
+                            <p>Refatorei o front-end de um protótipo para comparar estacionamentos por preço e distância a pé. A demo simula o fluxo de reserva até a confirmação com código de entrada.</p>
+                            <ul class="tags" aria-label="Tecnologias do Vaga Marcada">
+                                <li>React</li>
+                                <li>JavaScript</li>
+                                <li>Vite</li>
+                            </ul>
+                            <div class="project-links">
+                                <a class="text-link" href="https://vaga-marcada-piloto.pages.dev/">Abrir demo do Vaga Marcada</a>
+                                <a class="text-link" href="https://github.com/anapaulasanto/vaga-marcada">Ver código</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="project-card">
+                        <img class="project-image" src="src/images/projects/technology-news.webp" width="960" height="540" loading="lazy" alt="Página inicial do Technology News com busca e lista de notícias">
+                        <div class="project-content">
+                            <h3>Technology News</h3>
+                            <p>Desenvolvi uma aplicação de notícias em React com busca por título ou autor, paginação e páginas individuais para leitura. As notícias são carregadas pela NewsAPI.</p>
+                            <ul class="tags" aria-label="Tecnologias do Technology News">
+                                <li>React</li>
+                                <li>React Router</li>
+                                <li>Tailwind CSS</li>
+                            </ul>
+                            <div class="project-links">
+                                <a class="text-link" href="https://github.com/anapaulasanto/technology-news">Ver código do Technology News</a>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="section contact" id="contato" aria-labelledby="titulo-contato">
+            <div class="container contact-inner">
+                <div class="section-heading">
+                    <h2 id="titulo-contato">Contato</h2>
+                    <a class="email text-link" href="mailto:ana.paraujosanto@gmail.com">ana.paraujosanto@gmail.com</a>
+                </div>
+                <div class="actions">
+                    <a class="button button-secondary" href="https://br.linkedin.com/in/ana-paula-ara%C3%BAjo-22bb69267">LinkedIn</a>
+                    <a class="button button-secondary" href="https://github.com/anapaulasanto">GitHub</a>
+                </div>
+            </div>
+        </section>
     </main>
-    <script src="https://kit.fontawesome.com/c3d0edbf7e.js" crossorigin="anonymous"></script>
-    <script src="src/script/main.js"></script>
+
+    <footer class="site-footer">
+        <div class="container">Ana Paula Araújo <a class="text-link" href="#header">Voltar ao início</a></div>
+    </footer>
 </body>
 </html>

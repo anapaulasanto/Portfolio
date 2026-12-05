@@ -1,3 +1,14 @@
 :root {
-    --font-roboto: 'Roboto', sans-serif;
+    color-scheme: dark;
+    --page: #141118;
+    --surface: #1e1925;
+    --text: #f7f2fa;
+    --muted: #c8bdce;
+    --line: #403447;
+    --accent: #d8b4fe;
+    --accent-strong: #e9d5ff;
+    --accent-ink: #251137;
+    --gutter: clamp(1rem, 4vw, 3rem);
+    --radius: 1.25rem;
+    --font: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
 }
